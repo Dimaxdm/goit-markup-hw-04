@@ -1,0 +1,38 @@
+.team-section {
+  background-color: #f4f4fd;
+}
+
+.team-title {
+  margin-bottom: 72px;
+}
+
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+
+.team-list-item {
+  background-color: #ffffff;
+  border-radius: 0 0 4px 4px;
+  width: calc((100% - 24px * 3) / 4);
+}
+
+.team-list-img {
+  display: block;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.team-list-wrap {
+  padding: 32px 16px;
+  gap: 8px;
+}
+
+.team-subtitle {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.team-text {
+  text-align: center;
+}
