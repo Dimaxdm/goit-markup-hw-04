@@ -25,6 +25,10 @@ ol {
   padding: 0;
 }
 
+img {
+  display: block;
+}
+
 h1,
 h2,
 h3,
@@ -41,7 +45,8 @@ a {
 
 .container {
   max-width: 1158px;
-  padding: 0 15px;
+  padding-left: 15px;
+  padding-right: 15px;
   margin: 0 auto;
 }
 

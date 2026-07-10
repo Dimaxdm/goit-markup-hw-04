@@ -1,3 +1,15 @@
+.features-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 264px;
+  height: 112px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  background-color: #f4f4fd;
+  border: 1px solid #8e8f99;
+}
+
 .features-list {
   display: flex;
   gap: 24px;
