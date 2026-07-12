@@ -38,7 +38,7 @@
   position: absolute;
   width: 100%;
   left: 0;
-  bottom: -1px;
+  bottom: 0;
   height: 4px;
   border-radius: 2px;
   background-color: #404bbf;
